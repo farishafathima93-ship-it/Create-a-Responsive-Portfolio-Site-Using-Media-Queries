@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html> 
+<head> 
+<title>Responsive Portfolio</title>
+<link rel="stylesheet" href="style.css"> 
+</head>
+<body> 
+<header> 
+<h1>My Portfolio</h1>
+<nav> 
+<a href="#about">About</a> 
+<a href="#skills">Skills</a> 
+<a href="#contact">Contact</a> 
+</nav> 
+</header> 
+<section id="about"> 
+<h2> 
+About Me
+<p> 
+</h2> 
+Iamawebdeveloperpassionateaboutcreatingresponsive websites. 
+</p> 
+</section> 
+<section id="skills"> 
+<h2>Skills</h2> 
+<div class="skill-container"> 
+<div class="skill">HTML</div>
+<div class="skill">CSS</div> 
+<div class="skill">JavaScript</div> 
+</div> 
+</section> 
+<section id="contact">
+<h2>Contact</h2> 
+<p>Email: example@gmail.com</p> 
+</section> 
+</body>
+</html> 
+CSS Code (style.css) 
+*{
+margin: 0; 
+padding: 0; 
+box-sizing: border-box; 
+}
+body{ 
+font-family: 
+}
+header{ 
+Arial, sans-serif; 
+background-color: #333;
+color: white; 
+padding: 20px;
+text-align: center; 
+}
+nava{ 
+color: white;
+text-decoration: none;
+margin: 10px; 
+}
+section{ 
+padding: 20px; 
+}
+.
+skill-container
+flex
+; 
+display:
+justify-content:
+margin-top: 
+{ 
+space-around; 
+15px;
+}
+.skill{ 
+background-color: 
+padding: 
+;
+width: 
+text-align: 
+20px
+120px
+center
+;
+; 
+lightblue; 
+}
+/* Media Query */ 
+@media 
+nava 
+(max-width:
+{
+display: 
+margin: 
+block
+10px 0
+; 
+; 
+768px
+){ 
+}
+.
+}
+.skill{
+{ 
+skill-container
+column; 
+center; 
+flex-direction: 
+align-items: 
+width: 80%;
+margin-bottom: 
+}
+h1{
+font-size: 24px; 
+}
+}
+10px; 
